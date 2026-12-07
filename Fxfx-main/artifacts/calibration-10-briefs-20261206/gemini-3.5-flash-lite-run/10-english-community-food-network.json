@@ -1,0 +1,453 @@
+{
+  "file": "10-english-community-food-network.json",
+  "industry": "Nonprofit / Community Services",
+  "market": "English-speaking market",
+  "language": "en",
+  "brief": "Client: A local nonprofit coordinating community food-pantry locations and volunteer shifts.\nTask: Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations.\nChallenge: People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.\nAudience: Residents, local employers, and community groups in the metro area.\nAudience shift: People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations.\nCompetition: Other causes competing for volunteer time and charitable attention.\nKnown facts: No impact totals, eligibility rules, opening hours, or donation requirements are supplied.\nConstraints: Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action.",
+  "httpStatus": 200,
+  "response": {
+    "brief": "Client: A local nonprofit coordinating community food-pantry locations and volunteer shifts.\nTask: Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations.\nChallenge: People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.\nAudience: Residents, local employers, and community groups in the metro area.\nAudience shift: People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations.\nCompetition: Other causes competing for volunteer time and charitable attention.\nKnown facts: No impact totals, eligibility rules, opening hours, or donation requirements are supplied.\nConstraints: Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action.",
+    "insight": {
+      "mainInsight": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+      "lateralThinkingBreakdown": {
+        "provocation": {
+          "provocation": "This response uses only details stated in the current brief.",
+          "reversal": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+          "opportunity": "This response uses only details stated in the current brief.",
+          "creativeInsight": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention."
+        },
+        "analogies": [
+          {
+            "sourceField": "The stated challenge",
+            "sharedPrinciple": "This response uses only details stated in the current brief.",
+            "application": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+            "metaphor": "Clarifying the stated choice"
+          }
+        ],
+        "randomStimulus": {
+          "randomWord": "Choice",
+          "forcedConnection": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+          "visualMetaphor": "This response uses only details stated in the current brief.",
+          "unexpectedAngle": "Residents, local employers, and community groups in the metro area."
+        },
+        "oppositeThinking": {
+          "extremePositive": "Residents, local employers, and community groups in the metro area.",
+          "extremeNegative": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+          "desirableMiddle": "This response uses only details stated in the current brief.",
+          "paradox": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention."
+        },
+        "constraintReversal": {
+          "constraint": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+          "reversal": "This response uses only details stated in the current brief.",
+          "opportunity": "Residents, local employers, and community groups in the metro area.",
+          "insight": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention."
+        },
+        "synthesizedInsight": "This response uses only details stated in the current brief.",
+        "creativeBreakthrough": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+        "agentDebate": {
+          "voices": [
+            {
+              "agent": "Creative Rebel",
+              "stance": "Reframe the brief",
+              "sharpCritique": "Use only stated facts",
+              "contribution": "This response uses only details stated in the current brief."
+            },
+            {
+              "agent": "Strategy Master",
+              "stance": "Protect relevance",
+              "sharpCritique": "Add no promises",
+              "contribution": "This response uses only details stated in the current brief.",
+              "trendAngle": "",
+              "liveEventCite": ""
+            },
+            {
+              "agent": "Picky Client",
+              "stance": "Ask for clarity",
+              "sharpCritique": "Use the supplied details",
+              "contribution": "This response uses only details stated in the current brief."
+            }
+          ],
+          "conflictPoint": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+          "resolution": "This response uses only details stated in the current brief.",
+          "debateSummary": "This response uses only details stated in the current brief.",
+          "trendConnection": "This response uses only details stated in the current brief.",
+          "liveEventUsed": "",
+          "finalMasterpiece": {
+            "headline": "A local nonprofit coordinating community food-pantry locations and volunteer shifts.",
+            "tagline": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+            "coreIdea": "A local nonprofit coordinating community food-pantry locations and volunteer shifts. | Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations. | People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention. | Residents, local employers, and community groups in the metro area. | People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations. | Other causes competing for volunteer time and charitable attention.",
+            "emotionalTruth": "This response uses only details stated in the current brief.",
+            "creativeDevice": "This response uses only details stated in the current brief.",
+            "visualNotes": "Editorial visualization of the context stated in the brief: A local nonprofit coordinating community food-pantry locations and volunteer shifts. | Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations. | People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention. | Residents, local employers, and community groups in the metro area. | People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations. | Other causes competing for volunteer time and charitable attention."
+          }
+        },
+        "visualPrompt": {
+          "midjourneyPrompt": "Editorial visualization of the context stated in the brief: A local nonprofit coordinating community food-pantry locations and volunteer shifts. | Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations. | People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention. | Residents, local employers, and community groups in the metro area. | People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations. | Other causes competing for volunteer time and charitable attention.",
+          "negativePrompt": "Unsupported claims or details",
+          "styleKeywords": [
+            "editorial",
+            "realistic",
+            "clear"
+          ],
+          "colorPalette": [
+            "#F5F1E8",
+            "#53635A",
+            "#C49A6C"
+          ],
+          "mood": "Grounded",
+          "aspectRatio": "16:9",
+          "version": "grounded-fallback",
+          "trendInfluence": "This response uses only details stated in the current brief."
+        },
+        "visualPromptStatus": "fallback"
+      },
+      "constraints": [
+        "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention. | No impact totals, eligibility rules, opening hours, or donation requirements are supplied. | Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action."
+      ],
+      "opportunities": [
+        "This response uses only details stated in the current brief.",
+        "Clarifying the stated choice",
+        "Residents, local employers, and community groups in the metro area.",
+        "This response uses only details stated in the current brief."
+      ],
+      "metaphoricFraming": "Clarifying the stated choice",
+      "emotionalTruth": "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.",
+      "canonicalContext": {
+        "rawBrief": "Client: A local nonprofit coordinating community food-pantry locations and volunteer shifts.\nTask: Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations.\nChallenge: People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.\nAudience: Residents, local employers, and community groups in the metro area.\nAudience shift: People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations.\nCompetition: Other causes competing for volunteer time and charitable attention.\nKnown facts: No impact totals, eligibility rules, opening hours, or donation requirements are supplied.\nConstraints: Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action.",
+        "brandOrProduct": [
+          "A local nonprofit coordinating community food-pantry locations and volunteer shifts."
+        ],
+        "jtbd": [
+          "Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations."
+        ],
+        "challenge": [
+          "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention."
+        ],
+        "audience": [
+          "Residents, local employers, and community groups in the metro area."
+        ],
+        "audienceShift": [
+          "People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Other causes competing for volunteer time and charitable attention."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No impact totals, eligibility rules, opening hours, or donation requirements are supplied.",
+          "Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action."
+        ]
+      },
+      "creativeMethod": "Provocation + Analogies + Random Stimulus + Opposite Thinking + Constraint Reversal",
+      "evidenceReferences": []
+    },
+    "concept": {
+      "title": "The Clear Shift",
+      "tagline": "Real help is just knowing where to be and when.",
+      "coreIdea": "Connect metro area residents, local employers, and community groups directly with practical volunteer shifts and accurate pantry locations through clear, realistic expectations that replace vague intentions with steady action.",
+      "visualNotes": "Grounded, warm photography featuring community spaces, clear schedules, and everyday people engaged in straightforward coordination tasks. Avoid busy graphics or abstract metaphors; keep layouts orderly and legible.",
+      "creativeDevice": "Everyday clarity paired with gentle lateral reframing, replacing abstract worry about community needs with concrete local steps.",
+      "emotionalArc": "From feeling vaguely willing to help but hesitant due to unclear expectations, to feeling grounded, informed, and confident in taking a specific practical shift or sharing accurate location details.",
+      "targetParadox": "People want to support their community in practical ways, but remain unsure of what is actually useful, while local pantries need steady, reliable participation rather than occasional, unfocused attention.",
+      "lateralThinkingTechniques": [
+        "Reversing the assumption that helping requires grand gestures by focusing instead on steady, scheduled local shifts.",
+        "Shifting the attention from broad charitable guilt to specific, practical coordination and location sharing."
+      ],
+      "evidenceReferences": [],
+      "canonicalContext": {
+        "rawBrief": "Client: A local nonprofit coordinating community food-pantry locations and volunteer shifts.\nTask: Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations.\nChallenge: People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.\nAudience: Residents, local employers, and community groups in the metro area.\nAudience shift: People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations.\nCompetition: Other causes competing for volunteer time and charitable attention.\nKnown facts: No impact totals, eligibility rules, opening hours, or donation requirements are supplied.\nConstraints: Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action.",
+        "brandOrProduct": [
+          "A local nonprofit coordinating community food-pantry locations and volunteer shifts."
+        ],
+        "jtbd": [
+          "Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations."
+        ],
+        "challenge": [
+          "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention."
+        ],
+        "audience": [
+          "Residents, local employers, and community groups in the metro area."
+        ],
+        "audienceShift": [
+          "People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Other causes competing for volunteer time and charitable attention."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No impact totals, eligibility rules, opening hours, or donation requirements are supplied.",
+          "Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action."
+        ]
+      },
+      "generation": {
+        "mode": "provider-response",
+        "providers": [
+          "Gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "calls": [
+          {
+            "requestId": "fb547521-8964-4f77-a239-76c2aa796308",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "ee5a8b77-99c9-48c3-b962-13f625be9faf",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "59f3eb32-87c2-419d-8478-6973494b28e6",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "c0afd03e-2133-49d9-bdef-3603dd532752",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "2d266780-4a78-4be4-87cd-516acc8457ad",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "d05ab87e-6799-4731-9b69-1e3d490caf3d",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "6d7683ee-a574-4c54-94c4-f2413be55980",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "fa4dec1c-1f65-4ed0-89f8-928a6bd9b9c0",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "utility"
+          },
+          {
+            "requestId": "0f61352a-105a-4e61-b490-476ef88cb785",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "698302be-6a7f-4588-b280-4b4adde8afb1",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "final-artifact"
+          }
+        ]
+      }
+    },
+    "script": {
+      "script": "Using only details from the brief and approved concept.\n\nRecognition: A local nonprofit coordinating community food-pantry locations and volunteer shifts. | Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations. | People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention. | Residents, local employers, and community groups in the metro area. | People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations. | Other causes competing for volunteer time and charitable attention.\n\nTransformation: A local nonprofit coordinating community food-pantry locations and volunteer shifts. | Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations. | People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention. | Residents, local employers, and community groups in the metro area. | People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations. | Other causes competing for volunteer time and charitable attention.\n\nArrival: Using only details from the brief and approved concept.",
+      "beats": [
+        "recognition",
+        "transformation",
+        "arrival"
+      ],
+      "cameraLanguage": "Show only elements stated in the brief and approved concept.",
+      "narrativeStrategy": "Using only details from the brief and approved concept",
+      "emotionalTurning": "The stated challenge leads to a clear response.",
+      "lateralThinkingTechniques": [
+        "Brief-grounded synthesis"
+      ],
+      "evidenceReferences": [],
+      "canonicalContext": {
+        "rawBrief": "Client: A local nonprofit coordinating community food-pantry locations and volunteer shifts.\nTask: Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations.\nChallenge: People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention.\nAudience: Residents, local employers, and community groups in the metro area.\nAudience shift: People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations.\nCompetition: Other causes competing for volunteer time and charitable attention.\nKnown facts: No impact totals, eligibility rules, opening hours, or donation requirements are supplied.\nConstraints: Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action.",
+        "brandOrProduct": [
+          "A local nonprofit coordinating community food-pantry locations and volunteer shifts."
+        ],
+        "jtbd": [
+          "Encourage more residents to volunteer for a scheduled shift or share accurate information about pantry locations."
+        ],
+        "challenge": [
+          "People may want to help but are unsure what is useful, while community organizations need practical support rather than one-time attention."
+        ],
+        "audience": [
+          "Residents, local employers, and community groups in the metro area."
+        ],
+        "audienceShift": [
+          "People increasingly look for concrete ways to contribute locally, but have limited time and want clear expectations."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Other causes competing for volunteer time and charitable attention."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No impact totals, eligibility rules, opening hours, or donation requirements are supplied.",
+          "Do not invent impact statistics, pantry locations, hours, eligibility rules, or donation outcomes. Use respectful language and a direct, realistic call to action."
+        ]
+      },
+      "generation": {
+        "mode": "provider-response",
+        "providers": [
+          "Gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "calls": [
+          {
+            "requestId": "fb547521-8964-4f77-a239-76c2aa796308",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "ee5a8b77-99c9-48c3-b962-13f625be9faf",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "59f3eb32-87c2-419d-8478-6973494b28e6",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "c0afd03e-2133-49d9-bdef-3603dd532752",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "2d266780-4a78-4be4-87cd-516acc8457ad",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "d05ab87e-6799-4731-9b69-1e3d490caf3d",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "6d7683ee-a574-4c54-94c4-f2413be55980",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "fa4dec1c-1f65-4ed0-89f8-928a6bd9b9c0",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "utility"
+          },
+          {
+            "requestId": "0f61352a-105a-4e61-b490-476ef88cb785",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "698302be-6a7f-4588-b280-4b4adde8afb1",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "final-artifact"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "mode": "provider-response",
+      "providers": [
+        "Gemini"
+      ],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "calls": [
+        {
+          "requestId": "fb547521-8964-4f77-a239-76c2aa796308",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "ee5a8b77-99c9-48c3-b962-13f625be9faf",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "59f3eb32-87c2-419d-8478-6973494b28e6",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "c0afd03e-2133-49d9-bdef-3603dd532752",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "2d266780-4a78-4be4-87cd-516acc8457ad",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "d05ab87e-6799-4731-9b69-1e3d490caf3d",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "6d7683ee-a574-4c54-94c4-f2413be55980",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "fa4dec1c-1f65-4ed0-89f8-928a6bd9b9c0",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "utility"
+        },
+        {
+          "requestId": "0f61352a-105a-4e61-b490-476ef88cb785",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "698302be-6a7f-4588-b280-4b4adde8afb1",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "final-artifact"
+        }
+      ]
+    },
+    "pipelineStatus": "complete"
+  },
+  "runMetadata": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "startedAt": "2026-12-07T05:24:07.017Z",
+    "finishedAt": "2026-12-07T05:24:15.723Z",
+    "attempt": 1
+  }
+}

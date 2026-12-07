@@ -1,0 +1,452 @@
+{
+  "file": "08-english-public-transit.json",
+  "industry": "Public Transit",
+  "market": "English-speaking market",
+  "language": "en",
+  "brief": "Client: A city public-transit agency operating its existing bus and rail network.\nTask: Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys.\nChallenge: Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.\nAudience: Early-career adults and students in the city who already use phones to plan their day.\nAudience shift: They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices.\nCompetition: Private cars, ride-hailing, cycling, and walking.\nKnown facts: No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.\nConstraints: Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications.",
+  "httpStatus": 200,
+  "response": {
+    "brief": "Client: A city public-transit agency operating its existing bus and rail network.\nTask: Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys.\nChallenge: Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.\nAudience: Early-career adults and students in the city who already use phones to plan their day.\nAudience shift: They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices.\nCompetition: Private cars, ride-hailing, cycling, and walking.\nKnown facts: No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.\nConstraints: Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications.",
+    "insight": {
+      "mainInsight": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+      "lateralThinkingBreakdown": {
+        "provocation": {
+          "provocation": "This response uses only details stated in the current brief.",
+          "reversal": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+          "opportunity": "This response uses only details stated in the current brief.",
+          "creativeInsight": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends."
+        },
+        "analogies": [
+          {
+            "sourceField": "The stated challenge",
+            "sharedPrinciple": "This response uses only details stated in the current brief.",
+            "application": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+            "metaphor": "Clarifying the stated choice"
+          }
+        ],
+        "randomStimulus": {
+          "randomWord": "Choice",
+          "forcedConnection": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+          "visualMetaphor": "This response uses only details stated in the current brief.",
+          "unexpectedAngle": "Early-career adults and students in the city who already use phones to plan their day."
+        },
+        "oppositeThinking": {
+          "extremePositive": "Early-career adults and students in the city who already use phones to plan their day.",
+          "extremeNegative": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+          "desirableMiddle": "This response uses only details stated in the current brief.",
+          "paradox": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends."
+        },
+        "constraintReversal": {
+          "constraint": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+          "reversal": "This response uses only details stated in the current brief.",
+          "opportunity": "Early-career adults and students in the city who already use phones to plan their day.",
+          "insight": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends."
+        },
+        "synthesizedInsight": "This response uses only details stated in the current brief.",
+        "creativeBreakthrough": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+        "agentDebate": {
+          "voices": [
+            {
+              "agent": "Creative Rebel",
+              "stance": "Reframe the brief",
+              "sharpCritique": "Use only stated facts",
+              "contribution": "This response uses only details stated in the current brief."
+            },
+            {
+              "agent": "Strategy Master",
+              "stance": "Protect relevance",
+              "sharpCritique": "Add no promises",
+              "contribution": "This response uses only details stated in the current brief.",
+              "trendAngle": "",
+              "liveEventCite": ""
+            },
+            {
+              "agent": "Picky Client",
+              "stance": "Ask for clarity",
+              "sharpCritique": "Use the supplied details",
+              "contribution": "This response uses only details stated in the current brief."
+            }
+          ],
+          "conflictPoint": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+          "resolution": "This response uses only details stated in the current brief.",
+          "debateSummary": "This response uses only details stated in the current brief.",
+          "trendConnection": "This response uses only details stated in the current brief.",
+          "liveEventUsed": "",
+          "finalMasterpiece": {
+            "headline": "A city public-transit agency operating its existing bus and rail network.",
+            "tagline": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+            "coreIdea": "A city public-transit agency operating its existing bus and rail network. | Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys. | Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | Early-career adults and students in the city who already use phones to plan their day. | They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices. | Private cars, ride-hailing, cycling, and walking.",
+            "emotionalTruth": "This response uses only details stated in the current brief.",
+            "creativeDevice": "This response uses only details stated in the current brief.",
+            "visualNotes": "Editorial visualization of the context stated in the brief: A city public-transit agency operating its existing bus and rail network. | Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys. | Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | Early-career adults and students in the city who already use phones to plan their day. | They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices. | Private cars, ride-hailing, cycling, and walking."
+          }
+        },
+        "visualPrompt": {
+          "midjourneyPrompt": "Editorial visualization of the context stated in the brief: A city public-transit agency operating its existing bus and rail network. | Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys. | Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | Early-career adults and students in the city who already use phones to plan their day. | They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices. | Private cars, ride-hailing, cycling, and walking.",
+          "negativePrompt": "Unsupported claims or details",
+          "styleKeywords": [
+            "editorial",
+            "realistic",
+            "clear"
+          ],
+          "colorPalette": [
+            "#F5F1E8",
+            "#53635A",
+            "#C49A6C"
+          ],
+          "mood": "Grounded",
+          "aspectRatio": "16:9",
+          "version": "grounded-fallback",
+          "trendInfluence": "This response uses only details stated in the current brief."
+        },
+        "visualPromptStatus": "fallback"
+      },
+      "constraints": [
+        "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | No specific arrival-time, coverage, fare, emissions, or reliability claims are provided. | Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications."
+      ],
+      "opportunities": [
+        "This response uses only details stated in the current brief.",
+        "Clarifying the stated choice",
+        "Early-career adults and students in the city who already use phones to plan their day.",
+        "This response uses only details stated in the current brief."
+      ],
+      "metaphoricFraming": "Clarifying the stated choice",
+      "emotionalTruth": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+      "canonicalContext": {
+        "rawBrief": "Client: A city public-transit agency operating its existing bus and rail network.\nTask: Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys.\nChallenge: Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.\nAudience: Early-career adults and students in the city who already use phones to plan their day.\nAudience shift: They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices.\nCompetition: Private cars, ride-hailing, cycling, and walking.\nKnown facts: No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.\nConstraints: Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications.",
+        "brandOrProduct": [
+          "A city public-transit agency operating its existing bus and rail network."
+        ],
+        "jtbd": [
+          "Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys."
+        ],
+        "challenge": [
+          "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends."
+        ],
+        "audience": [
+          "Early-career adults and students in the city who already use phones to plan their day."
+        ],
+        "audienceShift": [
+          "They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Private cars, ride-hailing, cycling, and walking."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.",
+          "Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications."
+        ]
+      },
+      "creativeMethod": "Provocation + Analogies + Random Stimulus + Opposite Thinking + Constraint Reversal",
+      "evidenceReferences": []
+    },
+    "concept": {
+      "title": "A city public-transit agency operating its existing bus and rail network.",
+      "tagline": "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.",
+      "coreIdea": "A city public-transit agency operating its existing bus and rail network. | Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys. | Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | Early-career adults and students in the city who already use phones to plan their day. | They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices. | Private cars, ride-hailing, cycling, and walking.",
+      "visualNotes": "Use only the products, people, settings, and actions stated in the brief.",
+      "creativeDevice": "A city public-transit agency operating its existing bus and rail network. | Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys. | Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | Early-career adults and students in the city who already use phones to plan their day. | They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices. | Private cars, ride-hailing, cycling, and walking.",
+      "emotionalArc": "Recognition → Response → Resolution",
+      "targetParadox": "They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices.",
+      "lateralThinkingTechniques": [
+        "Brief-grounded synthesis"
+      ],
+      "evidenceReferences": [],
+      "canonicalContext": {
+        "rawBrief": "Client: A city public-transit agency operating its existing bus and rail network.\nTask: Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys.\nChallenge: Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.\nAudience: Early-career adults and students in the city who already use phones to plan their day.\nAudience shift: They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices.\nCompetition: Private cars, ride-hailing, cycling, and walking.\nKnown facts: No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.\nConstraints: Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications.",
+        "brandOrProduct": [
+          "A city public-transit agency operating its existing bus and rail network."
+        ],
+        "jtbd": [
+          "Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys."
+        ],
+        "challenge": [
+          "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends."
+        ],
+        "audience": [
+          "Early-career adults and students in the city who already use phones to plan their day."
+        ],
+        "audienceShift": [
+          "They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Private cars, ride-hailing, cycling, and walking."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.",
+          "Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications."
+        ]
+      },
+      "generation": {
+        "mode": "provider-response",
+        "providers": [
+          "Gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "calls": [
+          {
+            "requestId": "c72c533e-7463-4436-9995-1d56d8f785c5",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "4291b375-5f3c-4886-a8be-663eb44f6a5d",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "4ecb4b0a-f506-48cd-afa7-854559041298",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "5dcec300-90b2-4ab3-a595-7383ef05a486",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "636c0a49-c28a-49b9-86c3-edfd5a7031f9",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "f9d4a509-c5ca-4809-ac03-f047fdc82849",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "597b87ec-7d9d-4e2b-8179-39b2910b3501",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "154c1fd4-cf52-484a-8384-32a3b318ce27",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "utility"
+          },
+          {
+            "requestId": "b19ba593-ee6e-4527-a4c1-86ad0269da30",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "3bcb1b9a-c7d6-4a74-b09b-1a314e584b6b",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "final-artifact"
+          }
+        ]
+      }
+    },
+    "script": {
+      "script": "Using only details from the brief and approved concept.\n\nRecognition: A city public-transit agency operating its existing bus and rail network. | Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys. | Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | Early-career adults and students in the city who already use phones to plan their day. | They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices. | Private cars, ride-hailing, cycling, and walking.\n\nTransformation: A city public-transit agency operating its existing bus and rail network. | Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys. | Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends. | Early-career adults and students in the city who already use phones to plan their day. | They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices. | Private cars, ride-hailing, cycling, and walking.\n\nArrival: Using only details from the brief and approved concept.",
+      "beats": [
+        "recognition",
+        "transformation",
+        "arrival"
+      ],
+      "cameraLanguage": "Show only elements stated in the brief and approved concept.",
+      "narrativeStrategy": "Using only details from the brief and approved concept",
+      "emotionalTurning": "The stated challenge leads to a clear response.",
+      "lateralThinkingTechniques": [
+        "Brief-grounded synthesis"
+      ],
+      "evidenceReferences": [],
+      "canonicalContext": {
+        "rawBrief": "Client: A city public-transit agency operating its existing bus and rail network.\nTask: Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys.\nChallenge: Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends.\nAudience: Early-career adults and students in the city who already use phones to plan their day.\nAudience shift: They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices.\nCompetition: Private cars, ride-hailing, cycling, and walking.\nKnown facts: No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.\nConstraints: Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications.",
+        "brandOrProduct": [
+          "A city public-transit agency operating its existing bus and rail network."
+        ],
+        "jtbd": [
+          "Create a campaign that encourages occasional riders to consider transit for ordinary weekday journeys."
+        ],
+        "challenge": [
+          "Some residents assume transit is only practical for commuting and overlook it for errands or meeting friends."
+        ],
+        "audience": [
+          "Early-career adults and students in the city who already use phones to plan their day."
+        ],
+        "audienceShift": [
+          "They value flexibility and control, while becoming more attentive to the cost and impact of everyday choices."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Private cars, ride-hailing, cycling, and walking."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No specific arrival-time, coverage, fare, emissions, or reliability claims are provided.",
+          "Do not invent routes, app features, discounts, performance claims, or service guarantees. Keep the idea grounded in the existing network and usable in social and station communications."
+        ]
+      },
+      "generation": {
+        "mode": "provider-response",
+        "providers": [
+          "Gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "calls": [
+          {
+            "requestId": "c72c533e-7463-4436-9995-1d56d8f785c5",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "4291b375-5f3c-4886-a8be-663eb44f6a5d",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "4ecb4b0a-f506-48cd-afa7-854559041298",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "5dcec300-90b2-4ab3-a595-7383ef05a486",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "636c0a49-c28a-49b9-86c3-edfd5a7031f9",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "f9d4a509-c5ca-4809-ac03-f047fdc82849",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "597b87ec-7d9d-4e2b-8179-39b2910b3501",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "154c1fd4-cf52-484a-8384-32a3b318ce27",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "utility"
+          },
+          {
+            "requestId": "b19ba593-ee6e-4527-a4c1-86ad0269da30",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "3bcb1b9a-c7d6-4a74-b09b-1a314e584b6b",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "final-artifact"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "mode": "provider-response",
+      "providers": [
+        "Gemini"
+      ],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "calls": [
+        {
+          "requestId": "c72c533e-7463-4436-9995-1d56d8f785c5",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "4291b375-5f3c-4886-a8be-663eb44f6a5d",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "4ecb4b0a-f506-48cd-afa7-854559041298",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "5dcec300-90b2-4ab3-a595-7383ef05a486",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "636c0a49-c28a-49b9-86c3-edfd5a7031f9",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "f9d4a509-c5ca-4809-ac03-f047fdc82849",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "597b87ec-7d9d-4e2b-8179-39b2910b3501",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "154c1fd4-cf52-484a-8384-32a3b318ce27",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "utility"
+        },
+        {
+          "requestId": "b19ba593-ee6e-4527-a4c1-86ad0269da30",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "3bcb1b9a-c7d6-4a74-b09b-1a314e584b6b",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "final-artifact"
+        }
+      ]
+    },
+    "pipelineStatus": "complete"
+  },
+  "runMetadata": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "startedAt": "2026-12-07T05:21:56.910Z",
+    "finishedAt": "2026-12-07T05:22:05.815Z",
+    "attempt": 1
+  }
+}

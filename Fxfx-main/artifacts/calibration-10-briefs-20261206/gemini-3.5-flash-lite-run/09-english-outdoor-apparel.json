@@ -1,0 +1,455 @@
+{
+  "file": "09-english-outdoor-apparel.json",
+  "industry": "Outdoor Apparel",
+  "market": "English-speaking market",
+  "language": "en",
+  "brief": "Client: An outdoor apparel company selling its current range of everyday rain jackets.\nTask: Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers.\nChallenge: Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.\nAudience: Urban adults who walk, commute, and take occasional weekend trips.\nAudience shift: They want durable, versatile choices but are cautious about buying items they will rarely use.\nCompetition: Outdoor specialists, everyday fashion brands, and lower-priced general retailers.\nKnown facts: No verified waterproof rating, recycled content, warranty, or technical feature is supplied.\nConstraints: Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief.",
+  "httpStatus": 200,
+  "response": {
+    "brief": "Client: An outdoor apparel company selling its current range of everyday rain jackets.\nTask: Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers.\nChallenge: Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.\nAudience: Urban adults who walk, commute, and take occasional weekend trips.\nAudience shift: They want durable, versatile choices but are cautious about buying items they will rarely use.\nCompetition: Outdoor specialists, everyday fashion brands, and lower-priced general retailers.\nKnown facts: No verified waterproof rating, recycled content, warranty, or technical feature is supplied.\nConstraints: Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief.",
+    "insight": {
+      "mainInsight": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+      "lateralThinkingBreakdown": {
+        "provocation": {
+          "provocation": "This response uses only details stated in the current brief.",
+          "reversal": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+          "opportunity": "This response uses only details stated in the current brief.",
+          "creativeInsight": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible."
+        },
+        "analogies": [
+          {
+            "sourceField": "The stated challenge",
+            "sharedPrinciple": "This response uses only details stated in the current brief.",
+            "application": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+            "metaphor": "Clarifying the stated choice"
+          }
+        ],
+        "randomStimulus": {
+          "randomWord": "Choice",
+          "forcedConnection": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+          "visualMetaphor": "This response uses only details stated in the current brief.",
+          "unexpectedAngle": "Urban adults who walk, commute, and take occasional weekend trips."
+        },
+        "oppositeThinking": {
+          "extremePositive": "Urban adults who walk, commute, and take occasional weekend trips.",
+          "extremeNegative": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+          "desirableMiddle": "This response uses only details stated in the current brief.",
+          "paradox": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible."
+        },
+        "constraintReversal": {
+          "constraint": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+          "reversal": "This response uses only details stated in the current brief.",
+          "opportunity": "Urban adults who walk, commute, and take occasional weekend trips.",
+          "insight": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible."
+        },
+        "synthesizedInsight": "This response uses only details stated in the current brief.",
+        "creativeBreakthrough": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+        "agentDebate": {
+          "voices": [
+            {
+              "agent": "Creative Rebel",
+              "stance": "Reframe the brief",
+              "sharpCritique": "Use only stated facts",
+              "contribution": "This response uses only details stated in the current brief."
+            },
+            {
+              "agent": "Strategy Master",
+              "stance": "Protect relevance",
+              "sharpCritique": "Add no promises",
+              "contribution": "This response uses only details stated in the current brief.",
+              "trendAngle": "",
+              "liveEventCite": ""
+            },
+            {
+              "agent": "Picky Client",
+              "stance": "Ask for clarity",
+              "sharpCritique": "Use the supplied details",
+              "contribution": "This response uses only details stated in the current brief."
+            }
+          ],
+          "conflictPoint": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+          "resolution": "This response uses only details stated in the current brief.",
+          "debateSummary": "This response uses only details stated in the current brief.",
+          "trendConnection": "This response uses only details stated in the current brief.",
+          "liveEventUsed": "",
+          "finalMasterpiece": {
+            "headline": "An outdoor apparel company selling its current range of everyday rain jackets.",
+            "tagline": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+            "coreIdea": "An outdoor apparel company selling its current range of everyday rain jackets. | Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers. | Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible. | Urban adults who walk, commute, and take occasional weekend trips. | They want durable, versatile choices but are cautious about buying items they will rarely use. | Outdoor specialists, everyday fashion brands, and lower-priced general retailers.",
+            "emotionalTruth": "This response uses only details stated in the current brief.",
+            "creativeDevice": "This response uses only details stated in the current brief.",
+            "visualNotes": "Editorial visualization of the context stated in the brief: An outdoor apparel company selling its current range of everyday rain jackets. | Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers. | Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible. | Urban adults who walk, commute, and take occasional weekend trips. | They want durable, versatile choices but are cautious about buying items they will rarely use. | Outdoor specialists, everyday fashion brands, and lower-priced general retailers."
+          }
+        },
+        "visualPrompt": {
+          "midjourneyPrompt": "Editorial visualization of the context stated in the brief: An outdoor apparel company selling its current range of everyday rain jackets. | Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers. | Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible. | Urban adults who walk, commute, and take occasional weekend trips. | They want durable, versatile choices but are cautious about buying items they will rarely use. | Outdoor specialists, everyday fashion brands, and lower-priced general retailers.",
+          "negativePrompt": "Unsupported claims or details",
+          "styleKeywords": [
+            "editorial",
+            "realistic",
+            "clear"
+          ],
+          "colorPalette": [
+            "#F5F1E8",
+            "#53635A",
+            "#C49A6C"
+          ],
+          "mood": "Grounded",
+          "aspectRatio": "16:9",
+          "version": "grounded-fallback",
+          "trendInfluence": "This response uses only details stated in the current brief."
+        },
+        "visualPromptStatus": "fallback"
+      },
+      "constraints": [
+        "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible. | No verified waterproof rating, recycled content, warranty, or technical feature is supplied. | Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief."
+      ],
+      "opportunities": [
+        "This response uses only details stated in the current brief.",
+        "Clarifying the stated choice",
+        "Urban adults who walk, commute, and take occasional weekend trips.",
+        "This response uses only details stated in the current brief."
+      ],
+      "metaphoricFraming": "Clarifying the stated choice",
+      "emotionalTruth": "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.",
+      "canonicalContext": {
+        "rawBrief": "Client: An outdoor apparel company selling its current range of everyday rain jackets.\nTask: Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers.\nChallenge: Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.\nAudience: Urban adults who walk, commute, and take occasional weekend trips.\nAudience shift: They want durable, versatile choices but are cautious about buying items they will rarely use.\nCompetition: Outdoor specialists, everyday fashion brands, and lower-priced general retailers.\nKnown facts: No verified waterproof rating, recycled content, warranty, or technical feature is supplied.\nConstraints: Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief.",
+        "brandOrProduct": [
+          "An outdoor apparel company selling its current range of everyday rain jackets."
+        ],
+        "jtbd": [
+          "Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers."
+        ],
+        "challenge": [
+          "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible."
+        ],
+        "audience": [
+          "Urban adults who walk, commute, and take occasional weekend trips."
+        ],
+        "audienceShift": [
+          "They want durable, versatile choices but are cautious about buying items they will rarely use."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Outdoor specialists, everyday fashion brands, and lower-priced general retailers."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No verified waterproof rating, recycled content, warranty, or technical feature is supplied.",
+          "Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief."
+        ]
+      },
+      "creativeMethod": "Provocation + Analogies + Random Stimulus + Opposite Thinking + Constraint Reversal",
+      "evidenceReferences": []
+    },
+    "concept": {
+      "title": "The Regular Route",
+      "tagline": "Built for the streets you actually walk on.",
+      "coreIdea": "A campaign centered on urban adults who walk, commute, and take weekend trips, showing that everyday rain jackets belong in the flow of ordinary city life rather than on remote mountain peaks.",
+      "visualNotes": "Authentic urban environments: crowded sidewalks, morning bus stops, and neighborhood parks on damp days. No mountain gear, ice axes, or dramatic peaks. Warm, grounded lighting reflecting real city weather.",
+      "creativeDevice": "A gentle everyday observation contrasting dramatic outdoor media clichés with the actual, comfortable reality of walking to the neighborhood cafe or transit stop in the rain.",
+      "emotionalArc": "Moving from the feeling that outdoor gear is only for extreme, intimidating adventures to the relaxed realization that practical clothing fits naturally into an ordinary urban routine.",
+      "targetParadox": "Wanting reliable, versatile protection for everyday walking and commuting, but feeling alienated by marketing that only pictures extreme expeditions.",
+      "lateralThinkingTechniques": [
+        "Reversing the category standard by celebrating the ordinary commute instead of the extraordinary summit",
+        "Focusing on the quiet comfort of staying dry during routine walks rather than conquering harsh wilderness",
+        "Aligning the brand with everyday choices rather than specialized endurance tests"
+      ],
+      "evidenceReferences": [],
+      "canonicalContext": {
+        "rawBrief": "Client: An outdoor apparel company selling its current range of everyday rain jackets.\nTask: Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers.\nChallenge: Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.\nAudience: Urban adults who walk, commute, and take occasional weekend trips.\nAudience shift: They want durable, versatile choices but are cautious about buying items they will rarely use.\nCompetition: Outdoor specialists, everyday fashion brands, and lower-priced general retailers.\nKnown facts: No verified waterproof rating, recycled content, warranty, or technical feature is supplied.\nConstraints: Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief.",
+        "brandOrProduct": [
+          "An outdoor apparel company selling its current range of everyday rain jackets."
+        ],
+        "jtbd": [
+          "Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers."
+        ],
+        "challenge": [
+          "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible."
+        ],
+        "audience": [
+          "Urban adults who walk, commute, and take occasional weekend trips."
+        ],
+        "audienceShift": [
+          "They want durable, versatile choices but are cautious about buying items they will rarely use."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Outdoor specialists, everyday fashion brands, and lower-priced general retailers."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No verified waterproof rating, recycled content, warranty, or technical feature is supplied.",
+          "Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief."
+        ]
+      },
+      "generation": {
+        "mode": "provider-response",
+        "providers": [
+          "Gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "calls": [
+          {
+            "requestId": "019f780b-2877-47d8-b388-52f755f6fe89",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "90d2eb70-8fdd-412b-900d-2eb9a27ce450",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "e5aa5520-d72b-420b-b2b9-86dc4702ea3c",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "e3877e8a-69e0-4718-a135-ff9d4d51bf6f",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "0dab6f17-5900-4873-b3bf-0c50c8a14b35",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "4d4057cf-cbbc-4286-91ed-34e9b764e5ce",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "c5b52973-f226-48e1-a77e-f8443e9e4fe3",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "f3d38684-5b61-4149-915c-e88baaa6fbc1",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "utility"
+          },
+          {
+            "requestId": "6c44ef7d-c933-4f92-b7ca-a35361a51dc4",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "73605b7c-69b3-4c7b-bdc8-afa9a4a7f104",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "final-artifact"
+          }
+        ]
+      }
+    },
+    "script": {
+      "script": "[0:00 - 0:08] SCENE 1: RECOGNITION. An urban adult walks down a routine city sidewalk under a grey, drizzling sky, wearing an everyday rain jacket while holding a takeaway coffee. The camera stays at eye level, capturing the familiar rhythm of a daily commute among ordinary storefronts.\n\n[0:08 - 0:20] SCENE 2: TRANSFORMATION. The same commuter transitions smoothly from the weekday street walk to an occasional weekend trip, boarding a local train and stepping out onto a neighborhood park path. The everyday rain jacket proves versatile for these routine shifts in scenery without any extreme expeditions in sight.\n\n[0:20 - 0:30] SCENE 3: ARRIVAL. The commuter reaches their destination, a local cafe meeting spot, shaking off the light rain simply and easily. Supers: Built for the streets you actually walk on.",
+      "beats": [
+        "recognition",
+        "transformation",
+        "arrival"
+      ],
+      "cameraLanguage": "Eye-level framing, steady tracking shots, grounded urban perspective avoiding dramatic mountain angles.",
+      "narrativeStrategy": "Contrast the typical category trope of extreme mountain expeditions with the authentic, everyday reality of urban commuting and walking.",
+      "emotionalTurning": "Shifting the viewer's mindset from feeling under-equipped for serious adventures to realizing the jacket is practical for everyday, ordinary life.",
+      "lateralThinkingTechniques": [
+        "Reversal: Instead of taking the person to the wilderness, bring the focus strictly to the ordinary streets they already walk.",
+        "Subtraction: Strip away all extreme expedition imagery, ice axes, and dramatic peaks to highlight standard city routines."
+      ],
+      "evidenceReferences": [],
+      "canonicalContext": {
+        "rawBrief": "Client: An outdoor apparel company selling its current range of everyday rain jackets.\nTask: Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers.\nChallenge: Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible.\nAudience: Urban adults who walk, commute, and take occasional weekend trips.\nAudience shift: They want durable, versatile choices but are cautious about buying items they will rarely use.\nCompetition: Outdoor specialists, everyday fashion brands, and lower-priced general retailers.\nKnown facts: No verified waterproof rating, recycled content, warranty, or technical feature is supplied.\nConstraints: Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief.",
+        "brandOrProduct": [
+          "An outdoor apparel company selling its current range of everyday rain jackets."
+        ],
+        "jtbd": [
+          "Develop a campaign that makes the jacket relevant to people who enjoy being outside but do not identify as serious adventurers."
+        ],
+        "challenge": [
+          "Category advertising often shows extreme expeditions, which can make practical outdoor clothing feel less accessible."
+        ],
+        "audience": [
+          "Urban adults who walk, commute, and take occasional weekend trips."
+        ],
+        "audienceShift": [
+          "They want durable, versatile choices but are cautious about buying items they will rarely use."
+        ],
+        "marketSituation": [],
+        "competition": [
+          "Outdoor specialists, everyday fashion brands, and lower-priced general retailers."
+        ],
+        "history": [],
+        "background": [],
+        "mandatoryConstraints": [
+          "No verified waterproof rating, recycled content, warranty, or technical feature is supplied.",
+          "Do not invent materials, performance ratings, sustainability claims, products, or discounts. Show only ordinary activities supported by the brief."
+        ]
+      },
+      "generation": {
+        "mode": "provider-response",
+        "providers": [
+          "Gemini"
+        ],
+        "models": [
+          "gemini-3.5-flash-lite"
+        ],
+        "calls": [
+          {
+            "requestId": "019f780b-2877-47d8-b388-52f755f6fe89",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "90d2eb70-8fdd-412b-900d-2eb9a27ce450",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "e5aa5520-d72b-420b-b2b9-86dc4702ea3c",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "e3877e8a-69e0-4718-a135-ff9d4d51bf6f",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "0dab6f17-5900-4873-b3bf-0c50c8a14b35",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "4d4057cf-cbbc-4286-91ed-34e9b764e5ce",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "c5b52973-f226-48e1-a77e-f8443e9e4fe3",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "f3d38684-5b61-4149-915c-e88baaa6fbc1",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "utility"
+          },
+          {
+            "requestId": "6c44ef7d-c933-4f92-b7ca-a35361a51dc4",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "candidate-generation"
+          },
+          {
+            "requestId": "73605b7c-69b3-4c7b-bdc8-afa9a4a7f104",
+            "provider": "Gemini",
+            "model": "gemini-3.5-flash-lite",
+            "task": "final-artifact"
+          }
+        ]
+      }
+    },
+    "generation": {
+      "mode": "provider-response",
+      "providers": [
+        "Gemini"
+      ],
+      "models": [
+        "gemini-3.5-flash-lite"
+      ],
+      "calls": [
+        {
+          "requestId": "019f780b-2877-47d8-b388-52f755f6fe89",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "90d2eb70-8fdd-412b-900d-2eb9a27ce450",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "e5aa5520-d72b-420b-b2b9-86dc4702ea3c",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "e3877e8a-69e0-4718-a135-ff9d4d51bf6f",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "0dab6f17-5900-4873-b3bf-0c50c8a14b35",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "4d4057cf-cbbc-4286-91ed-34e9b764e5ce",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "c5b52973-f226-48e1-a77e-f8443e9e4fe3",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "f3d38684-5b61-4149-915c-e88baaa6fbc1",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "utility"
+        },
+        {
+          "requestId": "6c44ef7d-c933-4f92-b7ca-a35361a51dc4",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "candidate-generation"
+        },
+        {
+          "requestId": "73605b7c-69b3-4c7b-bdc8-afa9a4a7f104",
+          "provider": "Gemini",
+          "model": "gemini-3.5-flash-lite",
+          "task": "final-artifact"
+        }
+      ]
+    },
+    "pipelineStatus": "complete"
+  },
+  "runMetadata": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite",
+    "startedAt": "2026-12-07T05:23:01.963Z",
+    "finishedAt": "2026-12-07T05:23:09.698Z",
+    "attempt": 1
+  }
+}

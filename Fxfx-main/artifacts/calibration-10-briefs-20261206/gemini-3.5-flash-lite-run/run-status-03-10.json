@@ -1,0 +1,157 @@
+{
+  "model": "gemini-3.5-flash-lite",
+  "provider": "gemini",
+  "minimumStartIntervalMs": 65000,
+  "startedAt": "2026-12-07T05:12:01.286Z",
+  "briefs": [
+    {
+      "file": "03-egypt-education.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:12:01.287Z",
+          "finishedAt": "2026-12-07T05:12:10.474Z",
+          "httpStatus": 500,
+          "pipelineStatus": null,
+          "error": "Gateway charge exceeds its reserved estimate."
+        },
+        {
+          "attempt": 2,
+          "startedAt": "2026-12-07T05:13:06.339Z",
+          "finishedAt": "2026-12-07T05:13:09.212Z",
+          "httpStatus": 500,
+          "pipelineStatus": null,
+          "error": "Gateway charge exceeds its reserved estimate."
+        },
+        {
+          "attempt": 3,
+          "startedAt": "2026-12-07T05:16:31.688Z",
+          "finishedAt": "2026-12-07T05:16:48.980Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:16:48.981Z"
+    },
+    {
+      "file": "04-egypt-culture-tourism.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:17:36.719Z",
+          "finishedAt": "2026-12-07T05:17:50.104Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:17:50.105Z"
+    },
+    {
+      "file": "05-gulf-banking.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:18:41.767Z",
+          "finishedAt": "2026-12-07T05:18:52.765Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:18:52.765Z"
+    },
+    {
+      "file": "06-gulf-real-estate.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:19:46.803Z",
+          "finishedAt": "2026-12-07T05:19:57.261Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:19:57.261Z"
+    },
+    {
+      "file": "07-gulf-food-delivery.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:20:51.858Z",
+          "finishedAt": "2026-12-07T05:21:01.884Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:21:01.884Z"
+    },
+    {
+      "file": "08-english-public-transit.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:21:56.910Z",
+          "finishedAt": "2026-12-07T05:22:05.815Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:22:05.815Z"
+    },
+    {
+      "file": "09-english-outdoor-apparel.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:23:01.963Z",
+          "finishedAt": "2026-12-07T05:23:09.698Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:23:09.699Z"
+    },
+    {
+      "file": "10-english-community-food-network.json",
+      "attempts": [
+        {
+          "attempt": 1,
+          "startedAt": "2026-12-07T05:24:07.017Z",
+          "finishedAt": "2026-12-07T05:24:15.723Z",
+          "httpStatus": 200,
+          "pipelineStatus": "complete",
+          "error": null
+        }
+      ],
+      "status": "complete",
+      "httpStatus": 200,
+      "finishedAt": "2026-12-07T05:24:15.724Z"
+    }
+  ],
+  "updatedAt": "2026-12-07T05:24:15.724Z",
+  "resumedAt": "2026-12-07T05:16:31.686Z",
+  "gatewayBudgetRetryAccountingFixed": true,
+  "completedAt": "2026-12-07T05:24:15.724Z",
+  "completedCount": 8
+}
